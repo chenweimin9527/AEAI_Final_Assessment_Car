@@ -1,0 +1,28 @@
+# Keil build output and local settings
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.lst
+*.map
+*.dep
+*.iex
+build.log
+
+# Python and ground station runtime data
+__pycache__/
+*.pyc
+GroundStation/logs/
+GroundStation/.venv/
+
+# Archives and tool cache
+*.zip
+.workbuddy/
+.vscode/
